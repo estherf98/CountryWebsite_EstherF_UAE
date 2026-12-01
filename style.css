@@ -1,0 +1,39 @@
+.container{
+    display: flex;
+}
+
+.center{
+    justify-content: center;
+    align-items: center;
+}
+
+nav a{
+    color: darkred;
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: darkgreen;
+}
+
+nav{
+    background-color: beige;
+    padding: 15px;
+    border: 2px solid darkred;
+    border-radius: 3px;
+    margin: 20px;
+}
+
+#banner{
+    flex: 1;
+}
+
+#banner img{
+    height: 300px;
+}
+
+div h1, p{
+    text-align: center;
+}
