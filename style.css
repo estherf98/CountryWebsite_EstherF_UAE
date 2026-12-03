@@ -32,14 +32,9 @@ nav{
 
 #banner{
     flex: 1;
-    padding: 5px;
-}
-
-#banner img{
-    width: 200px;
-    height: 200px;
-    border-radius: 9px;
-    border: 2px solid black;
+    padding: 0px;
+    width: 400px;
+    height: 400px;
 }
 
 div h1, p{
@@ -52,10 +47,43 @@ div h1{
 }
 
 #main{
+    display: flex;
     flex-direction: column;
     margin: 30px;
     border: 2px solid black;
     border-radius: 8px;
-    padding: 30px;
     background-color: white;
+}
+
+#words{
+   width: 400px;
+   display: flex;
+   padding: 20px;
+   flex: 1;
+}
+
+#words p{
+    text-align: left;
+}
+
+#gallery{
+    display: flex;
+    flex: 1;
+    justify-content: right;
+}
+
+#gallery img{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    margin: 20px;
+    border-radius: 3px;
+}
+hj
+.content{
+    flex: 1;
+}
+
+#body{
+   display: flex;
 }
