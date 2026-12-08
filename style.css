@@ -1,6 +1,4 @@
-body{
-    background-color: honeydew;
-}
+
 
 .container{
     display: flex;
@@ -12,10 +10,11 @@ body{
 }
 
 nav a{
-    color: darkred;
+    color: white;
     flex: 1;
     text-align: center;
     text-decoration: none;
+    text-shadow: 0px 0px 2px white;
 }
 
 nav a:hover{
@@ -23,20 +22,21 @@ nav a:hover{
 }
 
 nav{
-    background-color: snow;
+    background-color: darkred;
     padding: 15px;
     border: 2px solid darkred;
-    border-radius: 3px;
-    margin: 20px;
 }
 
 #banner{
-    /* flex: 1; */
+    display: flex;
     padding: 0px;
-    background-image: url(https://t4.ftcdn.net/jpg/18/36/19/53/360_F_1836195391_SmDKTAVbxJ3jsmLLYTZxn4nDitvnAwPB.jpg);
+    background-image: url(https://i.pinimg.com/1200x/44/45/d4/4445d46883b91a65dd8f29c456d0a0e2.jpg);
     width: 10000px;
     height: 200px;
     background-size: cover;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
 }
 
 div h1, p{
@@ -45,6 +45,8 @@ div h1, p{
 
 h1{
     font-size: 50px;
+    color: white;
+    text-shadow: 0px 0px 3.5px black;
 }
 
 h2{
@@ -55,17 +57,14 @@ h2{
 #main{
     display: flex;
     flex-direction: column;
-    margin: 30px;
-    border: 2px solid black;
-    border-radius: 8px;
-    background-color: white;
-    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.63);
 }
 
 #words{
-   width: 400px;
-      padding: 20px;
-   flex: 1;
+    width: 400px;
+    padding: 20px;
+    flex: 1;
+    border-right: 2px solid darkred;
+    border-left: 2px solid darkred;
 }
 
 #words p{
@@ -76,14 +75,14 @@ h2{
     display: flex;
     flex: 1;
     justify-content: right;
+    padding: 20px;
 }
 
 #gallery img{
     width: 200px;
     height: 200px;
     border: 2px solid black;
-    margin: 20px;
-    border-radius: 3px;
+    margin: 5px;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.63);
     filter: grayscale(100%)
 }
@@ -99,6 +98,8 @@ h2{
 
 #body{
    display: flex;
+   border-left-color: darkred;
+   background-color: floralwhite;
 }
 
 #footer{
