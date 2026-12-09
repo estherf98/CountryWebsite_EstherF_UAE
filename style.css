@@ -12,6 +12,10 @@ body{
     align-items: center;
 }
 
+a{
+    color: green;
+}
+
 nav a{
     color: white;
     flex: 1;
@@ -40,6 +44,8 @@ nav{
     background-position: center;
     justify-content: center;
     align-items: center;
+    border: 2px solid darkred;
+    border-bottom: none;
 }
 
 div h1, p{
@@ -60,15 +66,13 @@ h2{
 #main{
     display: flex;
     flex-direction: column;
-    border: 2px solid darkred;
 }
 
-#words{
+.words{
     flex: 1;
-    padding: 20px;
 }
 
-#words p{
+.words p{
     text-align: left;
 }
 
@@ -93,14 +97,14 @@ h2{
     transition: 1s;
 }
 
-.content{
-    flex: 1;
-}
-
-#body{
+.body{
    display: flex;
    background-color: floralwhite;
    padding: 20px;
+   flex-direction: column;
+   border: 2px solid darkred;
+   border-top: none;
+   border-bottom: none;
 }
 
 #footer{
@@ -113,29 +117,27 @@ p, a, h1, ol{
     font-family: "Century Gothic";
 }
 
-ol{
-    line-height: 7px;
-}
-
-
-
 .culturepics{
-    padding: 0px;
-    background-color: #b2d5c0;
+    padding: 5px;
     flex: 1.42;
+    background-color: #B2D5C0;
+    overflow: hidden;
 }
 
 .culturepics img{
+    justify-content: center;
     height: 250px;
     border-radius: 4px;
-    border: 2px solid #B2d5c0;
-    padding: 2px;
+    margin: 2px;
+    border: 2px solid white;
+    box-shadow: 0px 0px 4px white;
 }
 
-#card{
-    border: 5px solid white;
+.card{
     box-shadow: 0px 0px 5px black;
     border-radius: 4px;
+    text-align: center;
+    align-items: center;
 }
 
 /* .inner{
@@ -159,11 +161,26 @@ ol{
     padding: 20px;
 } */
 
-#words h2{
+h2{
     color: darkgreen;
 }
 
 .columns{
+        flex-direction: column;
+}
+
+.culture-section{
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+
+}
+
+#homepage{
+    flex: 1;
+    padding: 0px;
+    flex-direction: row !important;
+}
+
+#home-content{
+    padding: 20px;
 }
