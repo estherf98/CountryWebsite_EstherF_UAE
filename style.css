@@ -120,14 +120,16 @@ ol{
 
 
 .culturepics{
-    padding: 20px;
-    flex: 3;
+    padding: 0px;
+    background-color: #b2d5c0;
+    flex: 1.42;
 }
 
 .culturepics img{
     height: 250px;
     border-radius: 4px;
-    border: 2px solid black;
+    border: 2px solid #B2d5c0;
+    padding: 2px;
 }
 
 #card{
@@ -156,3 +158,12 @@ ol{
 .inner p,h2{
     padding: 20px;
 } */
+
+#words h2{
+    color: darkgreen;
+}
+
+.columns{
+    display: flex;
+    flex-direction: column;
+}
