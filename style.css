@@ -127,7 +127,7 @@ p, a, h1, ol{
     flex-wrap: wrap;
 }
 
-.culturepics, .landmarkpics img{
+.culturepics img{
     justify-content: center;
     height: 250px;
     border-radius: 4px;
@@ -194,5 +194,10 @@ h2{
 }
 
 .landmarkpics img{
+    justify-content: center;
     height: 400px;
+    border-radius: 4px;
+    margin: 2px;
+    border: 2px solid white;
+    box-shadow: 0px 0px 4px white;
 }
