@@ -215,3 +215,12 @@ h2{
     height: 200px;
     width: 340px;
 }
+
+.card2 img:hover{
+    filter: opacity(50%);
+    transition: 2s;
+}
+
+.card2 p{
+    margin: 20px;
+}
