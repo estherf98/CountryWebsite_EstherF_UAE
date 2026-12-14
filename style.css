@@ -10,6 +10,7 @@ body{
 .center{
     justify-content: center;
     align-items: center;
+    text-align: center;
 }
 
 a{
@@ -123,7 +124,6 @@ p, a, h1, ol{
     padding: 5px;
     width: 800px;
     background-color: #B2D5C0;
-    overflow: hidden;
     flex-wrap: wrap;
 }
 
@@ -224,3 +224,11 @@ h2{
 .card2 p{
     margin: 20px;
 }
+
+.history-section{
+    display: flex;
+    flex-direction: row;
+    border-left: 2px solid darkred;
+    border-right: 2px solid darkred;
+}
+
