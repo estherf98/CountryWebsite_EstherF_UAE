@@ -232,3 +232,36 @@ h2{
     border-right: 2px solid darkred;
 }
 
+.history{
+    flex-direction: row !important;
+}
+
+.card3{
+    width: 340px;
+    flex-direction: row;
+    margin: 20px;
+    box-shadow: 2px 2px 2px black;
+    border-radius: 2px;
+    background-color: lightgray;
+}
+
+.card3 img{
+    padding: 0px;
+    height: 200px;
+    width: 340px;
+}
+
+.card3 img:hover{
+    filter: opacity(50%);
+    transition: 2s;
+}
+
+.card3 p{
+    margin: 20px;
+    padding: 20px;
+}
+
+.border{
+    border-left: 2px solid darkred;
+    border-right: 2px solid darkred;
+}
