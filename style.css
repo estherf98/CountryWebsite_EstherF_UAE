@@ -242,13 +242,14 @@ h2{
     margin: 20px;
     box-shadow: 2px 2px 2px black;
     border-radius: 2px;
-    background-color: lightgray;
+    background-color: rgb(231, 231, 231);
 }
 
 .card3 img{
     padding: 0px;
     height: 200px;
     width: 340px;
+    border-bottom: 2px solid black;
 }
 
 .card3 img:hover{
@@ -264,4 +265,42 @@ h2{
 .border{
     border-left: 2px solid darkred;
     border-right: 2px solid darkred;
+}
+
+.gallerysection{
+    flex-direction: row;
+}
+
+.card4{
+    flex: 1;
+    flex-direction: row;
+    margin: 20px;
+    box-shadow: 2px 2px 2px black;
+    border-radius: 2px;
+    background-color: #B2D5C0;
+    animation-name: slideDownAnimation;
+    animation-duration: 1s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: both;
+}
+
+@keyframes fadeAnimation {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.card4 img{
+    margin: 20px;
+    height: 250px;
+    width: 410px;
+    border-radius: 4px;
+    border: 2px solid black;
+    animation-name: fadeAnimation;
+    animation-duration: 2.3s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: both;
 }
